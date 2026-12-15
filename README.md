@@ -28,7 +28,9 @@ Rápido de usar, fácil de aprender y 100 % local: funciona sin internet.
 | 🧾 **Caja táctil** | Botones grandes, pensada para pantalla táctil, pero también se usa con mouse y teclado (atajos F1 a F10). |
 | 🌭 **Pedidos a la medida** | Quita ingredientes, elige la mayonesa y agrega una nota a cada producto. |
 | 🔎 **Lector de códigos** | Busca por nombre o escanea el código de barras. |
-| 📦 **Productos y stock** | Productos, categorías con foto y stock, administrados desde la misma app. |
+| 📦 **Productos y stock** | Productos, categorías con foto y stock, administrados desde la misma app. Tú eliges en qué categorías se pueden quitar ingredientes. |
+| 🥫 **Mayonesas del local** | El dueño crea las mayonesas; cualquier cajero marca una como agotada hasta que vuelva a haber. |
+| 🍔 **Menú de ejemplo** | Categorías y productos de comida rápida con ilustraciones, listos para ajustar a tu local. |
 | 👥 **Usuarios con PIN** | Dueño y cajeros, cada uno con su PIN y sus permisos. |
 | 💵 **Turnos y cierre de caja** | Apertura con monto inicial y cierre con el efectivo esperado y el contado. |
 | 🏷️ **Descuentos y pedidos en espera** | Descuentos autorizados por el dueño y pedidos que se dejan en espera mientras atiendes otro. |
@@ -63,7 +65,16 @@ Después, la primera vez, Tapago Lite te pide el nombre del local y crea el usua
 
 ## Actualizar
 
-Descarga la versión nueva e **instálala encima de la anterior**. Tus productos, ventas, usuarios y la licencia se conservan.
+Cierra Tapago Lite, descarga la versión nueva e **instálala encima de la anterior**. Tus productos, ventas, usuarios y la licencia se conservan, y no hay que activar de nuevo.
+
+## Versiones
+
+| Versión | Fecha | Novedades |
+|---|---|---|
+| [**1.1.0**](https://github.com/FutileLimon/tapago-lite-descargas/releases/tag/v1.1.0) | 14-12-2026 | La mayonesa elegida siempre sale en la comanda y el ticket. Mayonesas editables y agotadas, categorías donde se quitan ingredientes, menú de ejemplo e ilustraciones nuevas. |
+| [1.0.0](https://github.com/FutileLimon/tapago-lite-descargas/releases/tag/v1.0.0) | 13-12-2026 | Primera versión: caja táctil, productos y stock, usuarios con PIN, turnos, descuentos, dos impresoras y activación sin internet. |
+
+El detalle de cada versión está en [Releases](https://github.com/FutileLimon/tapago-lite-descargas/releases).
 
 ## Preguntas frecuentes
 
