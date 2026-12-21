@@ -34,8 +34,8 @@ Rápido de usar, fácil de aprender y 100 % local: funciona sin internet.
 | 👥 **Usuarios con PIN** | Dueño y cajeros, cada uno con su PIN y sus permisos. |
 | 💵 **Turnos y cierre de caja** | Apertura con monto inicial y cierre con el efectivo esperado y el contado. |
 | 🏷️ **Descuentos y pedidos en espera** | Descuentos autorizados por el dueño y pedidos que se dejan en espera mientras atiendes otro. |
-| 📊 **Ventas del día** | Resumen por método de pago (efectivo y tarjeta). |
-| 🖨️ **Dos impresoras** | Ticket en el mostrador y comanda en la cocina, por USB o por red. |
+| 📊 **Ventas y reportes** | Resumen del día por método de pago. El dueño ve el historial de cierres de caja y la tabla de ventas antes de exportarla a Excel. |
+| 🖨️ **Dos impresoras** | Ticket en el mostrador y comanda en la cocina, por USB o por red. Tú eliges qué productos van a la cocina y cuáles solo a la caja. |
 | 🌗 **Tema claro u oscuro** | Elige el que se vea mejor en tu local. |
 | 🔒 **Tus datos, en tu PC** | Todo queda en el equipo del local; no se envía nada a internet. |
 
@@ -71,7 +71,8 @@ Cierra Tapago Lite, descarga la versión nueva e **instálala encima de la anter
 
 | Versión | Fecha | Novedades |
 |---|---|---|
-| [**1.1.0**](https://github.com/FutileLimon/tapago-lite-descargas/releases/tag/v1.1.0) | 14-12-2026 | La mayonesa elegida siempre sale en la comanda y el ticket. Mayonesas editables y agotadas, categorías donde se quitan ingredientes, menú de ejemplo e ilustraciones nuevas. |
+| [**1.1.1**](https://github.com/FutileLimon/tapago-lite-descargas/releases/tag/v1.1.1) | 20-12-2026 | Reportes y cierres de caja para el dueño, tabla de ventas antes de exportar a Excel y elección de dónde se imprime cada producto (el ticket puede servir de vale de entrega). |
+| [1.1.0](https://github.com/FutileLimon/tapago-lite-descargas/releases/tag/v1.1.0) | 14-12-2026 | La mayonesa elegida siempre sale en la comanda y el ticket. Mayonesas editables y agotadas, categorías donde se quitan ingredientes, menú de ejemplo e ilustraciones nuevas. |
 | [1.0.0](https://github.com/FutileLimon/tapago-lite-descargas/releases/tag/v1.0.0) | 13-12-2026 | Primera versión: caja táctil, productos y stock, usuarios con PIN, turnos, descuentos, dos impresoras y activación sin internet. |
 
 El detalle de cada versión está en [Releases](https://github.com/FutileLimon/tapago-lite-descargas/releases).
